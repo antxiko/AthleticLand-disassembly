@@ -116,4 +116,3 @@ web: imagenes
 	rm -rf work/_site
 	$(JEKYLL) build -s docs -d work/_site
 	python3 tools/check_enlaces.py work/_site
-	@touch docs/.nojekyll
