@@ -162,7 +162,7 @@ Cuatro cosas, y solo cuatro:
 - **meter el pie en un charco**, que te deja dos puntos más allá y en el mismo
   hundimiento (0x68AE);
 - **una caída.** No por la altura a la que llegas: por la altura desde la que
-  caíste. Está en [Hallazgos](HALLAZGOS.html).
+  caíste. Está en [Hallazgos](CURIOSIDADES.html).
 
 Morirse no repinta la pantalla: se esconden todos los sprites de obstáculos
 (0x68DC), el jugador da vueltas 128 fotogramas (0x69D8), y la máquina de

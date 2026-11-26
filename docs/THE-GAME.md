@@ -163,7 +163,7 @@ Four ways, and only four:
 - **stepping into a puddle**, which drops you two points further on and into
   the same sinking (0x68AE);
 - **a fall.** Not the height you land at: the height you fell **from**. See
-  [Findings](FINDINGS.html).
+  [Findings](CURIOSITIES.html).
 
 Dying does not repaint the screen: every obstacle sprite is hidden (0x68DC),
 the player turns over and over for 128 frames (0x69D8), and the state machine
